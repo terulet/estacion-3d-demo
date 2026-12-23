@@ -1,0 +1,29 @@
+{
+  "name": "La Molina",
+  "lat": 42.335, "lon": 1.937, "timezone": "Europe/Madrid",
+  "season": { "from": 12, "to": 4 },
+  "weather": { "provider": "open-meteo", "lat": 42.33, "lon": 1.937, "elevation": 1900 },
+  "status": {
+    "url": "https://dadesobertes.fgc.cat/api/explore/v2.1/catalog/datasets/estat-dels-serveis-explotacio-la-molina/records?limit=100",
+    "format": "fgc"
+  },
+  "links": [
+    {
+      "web": { "es": "https://pirineu365.cat/es/lamolina/inicio/", "ca": "https://pirineu365.cat/lamolina/inici/", "en": "https://pirineu365.cat/en/lamolina/home/" },
+      "forfait": { "es": "https://ecommerce.pirineu365.cat/es/Products/Tickets/Filter/11ef737e-8dca-4e1d-b309-216f17653412", "ca": "https://ecommerce.pirineu365.cat/ca/Products/Tickets/Filter/11ef737e-8dca-4e1d-b309-216f17653412" },
+      "clases": { "es": "https://pirineu365.cat/es/lamolina/servicios/aprende-a-esquiar/", "ca": "https://pirineu365.cat/lamolina/serveis/apren-a-esquiar/", "en": "https://pirineu365.cat/en/lamolina/services/learn-to-ski/" },
+      "alquiler": { "es": "https://pirineu365.cat/es/lamolina/servicios/equipate/", "ca": "https://pirineu365.cat/lamolina/serveis/equipat/", "en": "https://pirineu365.cat/en/lamolina/services/gear-up/" },
+      "parking": { "es": "https://pirineu365.cat/es/lamolina/estacion/informacion-practica/", "en": "https://pirineu365.cat/en/lamolina/resort/technical-information/" },
+      "parte": { "es": "https://pirineu365.cat/es/lamolina/en-directo/infonieve/", "ca": "https://pirineu365.cat/lamolina/en-directe/infoneu/", "en": "https://pirineu365.cat/en/lamolina/live/infosnow/" },
+      "webcams": { "es": "https://pirineu365.cat/es/lamolina/en-directo/webcams/", "ca": "https://pirineu365.cat/lamolina/en-directe/webcams/", "en": "https://pirineu365.cat/en/lamolina/live/webcams/" }
+    },
+    {}
+  ],
+  "webcams": [
+    { "id": "comella", "name": "Cap de Comella", "img": "https://media.turismefgc.cat/lamolina/comella.jpg", "sector": 0, "x": 1050, "z": 493, "h": 6, "yaw": 166, "pitch": -3.5, "fov": 38 },
+    { "id": "torrent", "name": "Torrent Negre", "img": "https://media.turismefgc.cat/lamolina/torrent.jpg", "sector": 0, "x": 1268, "z": 868, "h": 9, "yaw": 176, "pitch": -5, "fov": 38 },
+    { "id": "pistallarga", "name": "Pista Llarga", "img": "https://media.turismefgc.cat/lamolina/plcomercial.jpg", "sector": 0, "x": 1316, "z": -913, "h": 8, "yaw": 168, "pitch": -4, "fov": 38, "fuse": false },
+    { "id": "tubbing", "name": "Tubbing · Johan Cruyff", "img": "https://media.turismefgc.cat/lamolina/tubbing.jpg", "sector": 0, "x": 633, "z": -672, "h": 7, "yaw": 160, "pitch": -9, "fov": 40, "fuse": false },
+    { "id": "intermitja", "name": "Telecabina · estación intermedia", "img": "https://media.turismefgc.cat/lamolina/telecabinasup.jpg", "sector": 0, "x": -1855, "z": 360, "h": 12, "yaw": 322, "pitch": -6.5, "fov": 40 }
+  ]
+}

@@ -13,12 +13,13 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="La Molina 3D" />
-    <script type="module" crossorigin src="./assets/index-DMssYbe8.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Jw_cVbex.css">
+    <script type="module" crossorigin src="./assets/index-DjqRbFGo.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C8TlfNdf.css">
   </head>
   <body>
     <canvas id="view"></canvas>
     <div id="labels"></div>
+    <div id="cinebars" aria-hidden="true"><i></i><i></i></div>
 
     <header id="top" class="ui">
       <div class="brand">
@@ -29,6 +30,7 @@
       <div id="stats"></div>
       <button id="live" hidden></button>
       <a id="open-full" target="_blank" rel="noopener" hidden></a>
+      <button id="btn-photo"><i class="ic ic-photo"></i></button>
       <button id="btn-share"><i class="ic ic-share"></i></button>
       <div id="lang" role="group" aria-label="Idioma">
         <button data-lang="es">ES</button><button data-lang="ca">CA</button><button data-lang="en">EN</button>
@@ -67,6 +69,12 @@
 
     <section id="card" class="ui panel" hidden></section>
 
+    <div id="photo" class="ui panel" hidden>
+      <label class="ph-hour"><span id="ph-time">12:00</span><input id="ph-hour" type="range" min="6" max="23" step="0.05"></label>
+      <button id="ph-pistes" aria-pressed="false"><span data-t="phPistes"></span></button>
+      <button id="ph-shot" class="go"><i class="ic ic-photo"></i><span></span></button>
+      <button id="ph-exit" class="x" aria-label="×">×</button>
+    </div>
     <div id="caption" class="ui" hidden></div>
     <div id="hint" class="ui" hidden></div>
 
